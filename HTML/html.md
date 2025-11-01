@@ -1,107 +1,273 @@
-Html:Hyper Text Markup Language
-Code: Code editor -> visual studio code , notepad, anytexteditior but its better that you use Vscode.
-World's first website : http://info.cern.ch/hypertext/WWW/TheProject.html
-Tags:Used for giving the semantic meaning to our website.
+# HTML Notes
 
-h1:Heading with most priority(Note: In a webpage there should be only one h1 tag).
-h2:priority after h1.
-h3:priority after h2.
-h4:priority after h3.
-h5:priority after h4.
-h6:priority after h6.
+**HTML:** Hyper Text Markup Language  
 
-'<p>': it is used to display simple content on the webpage.
-'<hr>': It stands for Horizontal Rule, which is used to give a horizontal line on the webpage.
-'<br>':This tag is used to give line break or paragraph break it is also a self closing tag.
+**Code Editors:** Visual Studio Code, Notepad, or any text editor (recommended: VS Code).  
 
-List in html can be achieved using two ways first is using ol(order list) tag and second is using ul(un-ordered list) tag.
-Eg:
+**World's First Website:** [http://info.cern.ch/hypertext/WWW/TheProject.html](http://info.cern.ch/hypertext/WWW/TheProject.html)
 
-<!-- <ol>
-<li>Milk</li>
-<li>Sugar</li>
+**Tags:** Used to give semantic meaning to a website.
+
+---
+
+## Headings
+
+- `<h1>`: Highest priority heading (only one per webpage).  
+- `<h2>`: Priority after `<h1>`.  
+- `<h3>`: Priority after `<h2>`.  
+- `<h4>`: Priority after `<h3>`.  
+- `<h5>`: Priority after `<h4>`.  
+- `<h6>`: Lowest priority heading.
+
+---
+
+## Text and Line Tags
+
+- `<p>`: Used to display simple content on a webpage.  
+- `<hr>`: Horizontal Rule — creates a horizontal line.  
+- `<br>`: Line break (self-closing tag).
+
+---
+
+## Lists
+
+Lists can be created in two ways:  
+1. **Ordered List (`<ol>`)**  
+2. **Unordered List (`<ul>`)**
+
+Example:
+```html
+<ol>
+  <li>Milk</li>
+  <li>Sugar</li>
 </ol>
+
 <ul>
-<li>Milk</li>
-<li>Sugar</li>
-</ul> -->
+  <li>Milk</li>
+  <li>Sugar</li>
+</ul>
+```
+## Hyperlinks
+Created using the `<a>` tag.
+Example:
+```
+<a href="https://example.com">Visit Example</a>
+<a href="https://example.com" target="_blank">Visit Example (New Tab)</a>
+```
+Attributes:
 
-Creating Hyper-Links in html
-In html hyper links are created using the anchor tag.
-Eg:
-<a href="website domain">Any text or desc </a>
-<a href="website domain" target="_blank">Any text or desc </a>
-Here target and href are the attributes or the properties of the html tags.
-Here target="\_blank" this is used to open the link in a new tab.
-<img>:This is used to diplay a picture on the webpage.
-it has few attributes imp ones are:
-src: this is the source path of the image file
-width: this is to set the width of the image.
-height:this is used to set the height of the image
-alt: if link is broken or image is not reloaded then this is used to give the alternate text at the place of the image sometimes used for screen reader or for blind people.
+`href`: Specifies the link URL.
 
-Tables in html:
-In html tables are created using the Table tag
+`target="_blank"`: Opens the link in a new tab.
 
-<td>: It is used to insert data in to tables inside the table
-<tr>: it is used to create a new row in the html table
-the table tag has one more attribute called as border used to give border in our html table.
-<th>: This tag inside table is used give the heading in table.
-<thead>,<tbody>,<tfoot> used to describe the heading,body and footer of the html table.
-FilePath in html:
-There are two types of file path in html.
-1. Relative Path:Path in which the files are contained
-2.Absolute Path:whole actual path.
+Images
 
-BoilerPlateCode:It's always recommended to write the boiler plate code.
+The <img> tag displays an image on a webpage.
 
-<!DOCTYPE html>:It says that we are using the html5 for writing our code.
-<html lang="en">: primary language of the website is english.
-<body>:content to be displayed in the webpage.
-<head>: content which are not displayed on the webpage mostly metadata.
-<title>: Used to give the title of the website.
-<meta name="viewport">:if not given viewport then it will display. in desktop version on smarphone.
+Attributes:
 
-<meta name="viewport" content="width=device-width" initial-scale="1.0">: Used to setup the width of the content on the devices. intial zoom 100%.
-<meta charset="UTF-8">: 1byte,2byte,3byte,4byte all supported.
+`src`: Path to the image.
 
-<div>:Its a container.help to group all different tags inside one common container.
+`width`: Sets the width.
 
-class:used to group together same tags .
-id:its used to uniquely select an element.
-class can be repeated but id cannot be repeated its always unique.
+`height`: Sets the height.
 
-Header:Contains nav links of the website.
-Body:Contains the content of the website.
-Footer:Rest of the information is inside the footer.
+`alt`: Alternate text if the image fails to load (also used by screen readers).
 
-Forms in Html:
-Forms are created in html using the form tag
-it has input tag which is used to create input which also has a attribute type used to define the type of the input also conatains name attribute which is used to specify easy access fort the backend to get the details easily mapped
+Example:
+```<img src="image.jpg" width="300" height="200" alt="Sample Image">```
 
-RadioButtons:
-They are used to create selection buttons.
-label for="something" and in the input id ="something" is used make them clickable
-bydefault the value of radio button is on&off
-so we use the value attrib inside radio button.
+## Tables
 
-CheckBox:
-THese are used for multiple selections in html forms.
+Tables are created using the <table> tag.
 
-Media Tag in html:
-Useed for integrating media in our website like youtubevideo,audiofiles,videos.etc.
-using <audio> tag we can use audio
-using <video> tag we can add video in our html website.
-<audio controls>
-<source src="./aud.mp3" type="audio/mp3">
-Your browser doesnot support audio.
+Tags Used:
+
+`<tr>`: Creates a new row.
+
+`<td>`: Inserts table data.
+
+`<th>`: Creates a table heading.
+
+`<thead>`, `<tbody>`, `<tfoot>`: Define table header, body, and footer sections.
+
+Example:
+```
+<table border="1">
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>John</td>
+      <td>25</td>
+    </tr>
+  </tbody>
+</table>
+```
+
+## FilePaths
+
+Relative Path: Refers to files located within the same folder or project.
+
+Absolute Path: Full system or URL path to a file.
+
+## BoilerPlate Code:
+Html5 Boilerplate Structure
+```
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- Content here -->
+  </body>
+</html>
+```
+Explanation:
+
+`<!DOCTYPE html>`: Declares the document as HTML5.
+
+`<html lang="en">`: Specifies language as English.
+
+`<head>`: Contains metadata and external links.
+
+`<body>`: Displays the main content.
+
+`<meta charset="UTF-8">`: Supports multiple-byte characters.
+
+`<meta name="viewport" content="width=device-width, initial-scale=1.0">`: Enables responsiveness on all devices.
+
+## Div, Class, and ID
+
+`<div>`: Acts as a container for grouping elements.
+
+`class`: Groups multiple elements together (reusable).
+
+`id`: Unique identifier (cannot be repeated).
+
+```
+<div class="container" id="main">
+  <p>This is a section inside a div.</p>
+</div>
+```
+
+## Basic Page Structure
+
+Header: Contains navigation links.
+
+Body: Contains main content.
+
+Footer: Contains extra information or credits.
+
+## Forms
+
+Forms are created using the `<form>` tag.
+They contain input elements for user data collection.
+
+**Attributes of** `<input>`:
+
+type: Specifies input type (text, password, email, etc.).
+
+name: Defines a unique name for backend mapping.
+
+Example:
+```
+<form>
+  <label for="name">Name:</label>
+  <input type="text" id="name" name="username">
+  <input type="submit" value="Submit">
+</form>
+```
+
+## Radio Buttons
+
+Used to allow single selection among multiple options.
+
+Example:
+```
+<label for="male">Male</label>
+<input type="radio" id="male" name="gender" value="male">
+
+<label for="female">Female</label>
+<input type="radio" id="female" name="gender" value="female">
+```
+
+Note: The for attribute in `<label>` and the id of the `<input>` must match to make it clickable.
+
+## Checkboxes
+
+Used for multiple selections in a form.
+
+Examples:
+```
+<label for="html">HTML</label>
+<input type="checkbox" id="html" name="course" value="HTML">
+
+<label for="css">CSS</label>
+<input type="checkbox" id="css" name="course" value="CSS">
+```
+## Media Tags
+HTML5 supports embedding audio and video directly.
+
+Audio Example:
+
+```<audio controls>
+  <source src="./aud.mp3" type="audio/mp3">
+  Your browser does not support the audio element.
 </audio>
-<video controls>
-<source src="./vid.mp4" type="video/mp4">
-Your browser doesnot support audio.
-</video>
-The above are the new way to use media in html5
+```
 
-how to embed youtube videos in our html webpage:
-this is achieved using the iframe tag.
-<iframe src="https://www.youtube.com/embed/ybgU320cUcE" allowfullscreen></iframe>
+Video Example:
+```
+<video controls>
+  <source src="./vid.mp4" type="video/mp4">
+  Your browser does not support the video element.
+</video>
+```
+
+
+Embedding YouTube Videos
+
+Use the `<iframe>` tag to embed YouTube videos.
+Example:
+```<iframe src="https://www.youtube.com/embed/ybgU320cUcE" allowfullscreen></iframe>```
+
+## Summary
+
+- HTML is the foundation of every webpage.  
+- It defines the structure and content using tags.  
+- Always start with the boilerplate structure.  
+- Use semantic tags for better SEO and accessibility.  
+- Practice writing clean and well-indented HTML code.
+
+---
+
+## HTML Best Practices
+
+- Use meaningful and semantic tag names for better readability.  
+- Always close tags properly (except self-closing tags like `<br>` or `<img>`).  
+- Add `alt` text for all images to improve accessibility.  
+- Keep indentation consistent for cleaner code.  
+- Use external CSS and JavaScript files instead of inline code.  
+- Validate your HTML using [W3C Validator](https://validator.w3.org/).  
+- Use proper heading hierarchy (`<h1>` to `<h6>`) for structure and SEO.  
+- Use comments wisely to explain code sections.
+
+---
+
+## Next Steps
+
+- Learn **CSS** to style and design your HTML pages.  
+- Explore **HTML5 semantic elements** like `<header>`, `<footer>`, `<section>`, and `<article>`.  
+- Experiment with **forms**, **tables**, and **media tags**.  
+- Build small projects like a **portfolio website**, **resume page**, or **landing page**.  
+- Practice writing responsive layouts using **meta viewport** and **CSS Flexbox/Grid**.
+
+
