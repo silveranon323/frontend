@@ -46,3 +46,43 @@ In html tables are created using the Table tag
 the table tag has one more attribute called as border used to give border in our html table.
 <th>: This tag inside table is used give the heading in table.
 <thead>,<tbody>,<tfoot> used to describe the heading,body and footer of the html table.
+FilePath in html:
+There are two types of file path in html.
+1. Relative Path:Path in which the files are contained
+2.Absolute Path:whole actual path.
+
+BoilerPlateCode:It's always recommended to write the boiler plate code.
+
+<!DOCTYPE html>:It says that we are using the html5 for writing our code.
+<html lang="en">: primary language of the website is english.
+<body>:content to be displayed in the webpage.
+<head>: content which are not displayed on the webpage mostly metadata.
+<title>: Used to give the title of the website.
+<meta name="viewport">:if not given viewport then it will display. in desktop version on smarphone.
+
+
+<meta name="viewport" content="width=device-width" initial-scale="1.0">: Used to setup the width of the content on the devices. intial zoom 100%.
+<meta charset="UTF-8">: 1byte,2byte,3byte,4byte all supported.
+
+<div>:Its a container.help to group all different tags inside one common container.
+
+class:used to group together same tags .
+id:its used to uniquely select an element.
+class can be repeated but id cannot be repeated its always unique.
+
+Header:Contains nav links of the website.
+Body:Contains the content of the website.
+Footer:Rest of the information is inside the footer.
+
+Forms in Html:
+Forms are created in html using the form tag
+it has input tag which is used to create input which also has a attribute type used to define the type of the input also conatains name attribute which is used to specify easy access fort the backend to get the details easily mapped
+
+RadioButtons:
+They are used to create selection buttons.
+label for="something" and in the input id ="something" is used make them clickable 
+bydefault the value of radio button is on&off
+so we use the value attrib inside radio button.
+
+CheckBox:
+THese are used for multiple selections in html forms.
