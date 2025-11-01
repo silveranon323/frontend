@@ -4,7 +4,7 @@ World's first website : http://info.cern.ch/hypertext/WWW/TheProject.html
 Tags:Used for giving the semantic meaning to our website.
 
 h1:Heading with most priority(Note: In a webpage there should be only one h1 tag).
-h2:priority after  h1.
+h2:priority after h1.
 h3:priority after h2.
 h4:priority after h3.
 h5:priority after h4.
@@ -16,6 +16,7 @@ h6:priority after h6.
 
 List in html can be achieved using two ways first is using ol(order list) tag and second is using ul(un-ordered list) tag.
 Eg:
+
 <!-- <ol>
 <li>Milk</li>
 <li>Sugar</li>
@@ -31,7 +32,7 @@ Eg:
 <a href="website domain">Any text or desc </a>
 <a href="website domain" target="_blank">Any text or desc </a>
 Here target and href are the attributes or the properties of the html tags.
-Here target="_blank" this is used to open the link in a new tab.
+Here target="\_blank" this is used to open the link in a new tab.
 <img>:This is used to diplay a picture on the webpage.
 it has few attributes imp ones are:
 src: this is the source path of the image file
@@ -41,6 +42,7 @@ alt: if link is broken or image is not reloaded then this is used to give the al
 
 Tables in html:
 In html tables are created using the Table tag
+
 <td>: It is used to insert data in to tables inside the table
 <tr>: it is used to create a new row in the html table
 the table tag has one more attribute called as border used to give border in our html table.
@@ -59,7 +61,6 @@ BoilerPlateCode:It's always recommended to write the boiler plate code.
 <head>: content which are not displayed on the webpage mostly metadata.
 <title>: Used to give the title of the website.
 <meta name="viewport">:if not given viewport then it will display. in desktop version on smarphone.
-
 
 <meta name="viewport" content="width=device-width" initial-scale="1.0">: Used to setup the width of the content on the devices. intial zoom 100%.
 <meta charset="UTF-8">: 1byte,2byte,3byte,4byte all supported.
@@ -80,9 +81,27 @@ it has input tag which is used to create input which also has a attribute type u
 
 RadioButtons:
 They are used to create selection buttons.
-label for="something" and in the input id ="something" is used make them clickable 
+label for="something" and in the input id ="something" is used make them clickable
 bydefault the value of radio button is on&off
 so we use the value attrib inside radio button.
 
 CheckBox:
 THese are used for multiple selections in html forms.
+
+Media Tag in html:
+Useed for integrating media in our website like youtubevideo,audiofiles,videos.etc.
+using <audio> tag we can use audio
+using <video> tag we can add video in our html website.
+<audio controls>
+<source src="./aud.mp3" type="audio/mp3">
+Your browser doesnot support audio.
+</audio>
+<video controls>
+<source src="./vid.mp4" type="video/mp4">
+Your browser doesnot support audio.
+</video>
+The above are the new way to use media in html5
+
+how to embed youtube videos in our html webpage:
+this is achieved using the iframe tag.
+<iframe src="https://www.youtube.com/embed/ybgU320cUcE" allowfullscreen></iframe>
