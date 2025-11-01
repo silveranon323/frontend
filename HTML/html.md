@@ -38,3 +38,11 @@ src: this is the source path of the image file
 width: this is to set the width of the image.
 height:this is used to set the height of the image
 alt: if link is broken or image is not reloaded then this is used to give the alternate text at the place of the image sometimes used for screen reader or for blind people.
+
+Tables in html:
+In html tables are created using the Table tag
+<td>: It is used to insert data in to tables inside the table
+<tr>: it is used to create a new row in the html table
+the table tag has one more attribute called as border used to give border in our html table.
+<th>: This tag inside table is used give the heading in table.
+<thead>,<tbody>,<tfoot> used to describe the heading,body and footer of the html table.
